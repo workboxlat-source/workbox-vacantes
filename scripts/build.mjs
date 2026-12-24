@@ -42,7 +42,7 @@ for (const j of jobs) {
   if (!state[j.id] || !fs.existsSync(file)) {
     const d = await fetchDetail(j.id).catch(() => null);
     if (d && d.active === false) continue;
-    job = { ...j, ...(d || {}), area: j.area || d?.area };
+    job = { ...j, ...(d || {}), title: j.title, area: j.area || d?.area };
     fs.writeFileSync(file, await renderCard(job));
     state[j.id] = { title: job.title, location: job.location, min: job.min, max: job.max, area: job.area, level: job.level, summary: job.summary, first: new Date().toISOString() };
     rendered++;
