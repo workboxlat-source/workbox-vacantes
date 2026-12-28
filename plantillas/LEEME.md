@@ -8,3 +8,7 @@
   `ffmpeg -framerate 30 -i fr/%04d.jpg -i a.wav -vf "scale=in_color_matrix=bt601:in_range=pc:out_color_matrix=bt709:out_range=tv,format=yuv420p" -c:v libx264 -crf 17 -c:a aac -b:a 160k -ar 48000 -movflags +faststart -shortest reel.mp4`
 
 Estilo: fondo #F4F6F8 o #0B1F33, verde #17705A, menta #7FD1B9, gris #43566B. Newsreader 500 para titulares, Manrope para texto, WORKBOX en Poppins 700 con espaciado.
+
+Piezas de enero de 2027:
+- `sueldo.py`: carrusel "¿Cuánto quieres ganar?", imagen de Facebook y portada del Reel del CV. Usa las fuentes de `fuentes/` y exporta JPG a `../2027-01/`.
+- `reel_cv.html` y `reel_cv.py`: Reel de 12 segundos "Tu CV en 10 segundos". `python3 reel_cv.py all CARPETA_TEMPORAL salida.mp4` crea fotogramas, música y video.

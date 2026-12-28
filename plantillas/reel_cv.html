@@ -1,0 +1,45 @@
+<!doctype html><html lang="es-MX"><meta charset="utf-8"><style>
+@font-face{font-family:N;src:url(fuentes/newsreader-latin-standard-normal.woff2);font-weight:200 800}
+@font-face{font-family:NI;src:url(fuentes/newsreader-latin-standard-italic.woff2);font-weight:200 800}
+@font-face{font-family:M;src:url(fuentes/manrope-latin-600-normal.woff2);font-weight:600}
+@font-face{font-family:M;src:url(fuentes/manrope-latin-700-normal.woff2);font-weight:700}
+@font-face{font-family:P;src:local("Poppins Bold"),local("Poppins-Bold")}
+*{box-sizing:border-box;margin:0}body{width:1080px;height:1920px;overflow:hidden;background:#F4F6F8;color:#0B1F33;font-family:M;font-weight:600}
+.s{position:absolute;inset:0;padding:300px 100px 0 90px;visibility:hidden}
+.dk{background:#0B1F33;color:#fff}
+h1{font-family:N;font-weight:500;letter-spacing:-4px;line-height:.98;font-size:160px}
+h2{font-family:N;font-weight:500;letter-spacing:-3px;line-height:1;font-size:128px}
+.n{font-family:N;font-weight:500;color:#17705A;font-size:300px;line-height:.75;letter-spacing:-10px;height:250px}
+.g{color:#17705A}.mi{color:#7FD1B9}.sl{color:#43566B}
+.b{position:absolute;border-radius:44px;padding:40px 48px;font-size:54px;line-height:1.2}
+.row{display:flex;align-items:center;gap:36px;border-top:3px solid #CBD4DD;padding:38px 0;font-size:54px}
+.row b{width:200px;color:#43566B;font-weight:700}
+.bar{position:absolute;left:0;top:0;height:14px;background:#17705A;z-index:9}
+.tag{position:absolute;top:170px;left:90px;right:100px;display:flex;justify-content:space-between;font-size:34px;font-weight:700;z-index:8}
+.tag i{font:700 30px P;letter-spacing:8px}
+.card{background:#fff;border:3px solid #CBD4DD;border-radius:24px;padding:44px 48px}
+</style><body>
+<div class="bar" id="bar"></div><div class="tag" id="tag"><span>Tu CV en 10 segundos</span><i>WORKBOX</i></div>
+<div class="s" data-a="0" data-e="2"><h1 style="margin-top:190px;font-size:164px"><div data-i="-1">¿Qué le falta</div></h1><h1 class="g" style="margin-top:60px;font-size:164px"><div data-i=".25">a este CV de</div><div data-i=".35">residente de</div><div data-i=".45">obra?</div></h1></div>
+<div class="s" data-a="2" data-e="7.6">
+<div class="card" data-i="0" style="position:absolute;left:90px;top:290px;width:890px;height:830px;padding:52px 44px">
+<div style="display:flex;justify-content:space-between;align-items:baseline"><span class="sl" style="font-size:36px">Experiencia</span><span class="sl" style="font-size:34px">Ejemplo ficticio</span></div>
+<div class="hl" data-h="0" data-z="1.9" style="margin-top:34px"><div style="font:500 92px/1.05 N;letter-spacing:-2px">Residente de obra</div><div class="sl" style="font-size:46px;margin-top:14px">Marzo 2021 a la fecha</div></div>
+<div class="hl" data-h="1.9" data-z="3.8" style="margin-top:22px;font-size:58px">Supervisión de obra</div>
+<div class="hl" data-h="3.8" data-z="9" style="margin-top:8px;font-size:58px">Manejo de personal</div>
+<div class="hl" style="margin-top:8px;font-size:58px">Control de avances</div></div>
+<div class="nt" data-h="0" data-z="1.9"><h2 class="g">Bien: puesto<br>y fechas claros</h2></div>
+<div class="nt" data-h="1.9" data-z="3.8"><h2>¿Qué obra?<br>¿De qué tamaño?</h2></div>
+<div class="nt" data-h="3.8" data-z="9"><h2>¿Cuántas<br>personas?</h2></div></div>
+<div class="s dk" data-a="7.6" data-e="10"><p class="mi" data-i="-1" style="margin-top:150px;font-size:60px;font-weight:700">Mejor así</p><h2 style="margin-top:50px;font-size:120px;line-height:1.04"><div data-i=".05">“Supervisé</div><div data-i=".15" class="mi">48 viviendas</div><div data-i=".3">con <span class="mi">35 personas</span></div><div data-i=".45">a mi cargo.”</div></h2><p data-i=".6" style="margin-top:80px;font-size:40px;color:#D5DEE7">Ejemplo ficticio</p></div>
+<div class="s" data-a="10" data-e="99"><h1 style="margin-top:190px;font-size:164px"><div data-i="0">Ponle</div><div data-i=".08" class="g">números</div><div data-i=".16">a tu CV</div></h1><p data-i=".5" style="margin-top:80px;font-size:62px;line-height:1.25;font-weight:700;width:860px">Solo los que puedas comprobar.</p><p data-i=".7" class="sl" style="margin-top:70px;font-size:46px">@workbox.lat</p></div>
+<style>.hl{padding:22px 24px;border-radius:16px;border:5px solid transparent}.nt{position:absolute;left:90px;top:1190px;width:900px}.nt h2{font-size:112px}.l{height:20px;background:#CBD4DD;border-radius:9px}u{text-decoration:none;display:block}</style>
+<script>
+const D=12,ez=x=>1-Math.pow(1-Math.min(1,Math.max(0,x)),4);
+function seek(t){bar.style.width=1080*t/D+'px';let dark=0;
+document.querySelectorAll('.s').forEach(s=>{const a=+s.dataset.a,e=+s.dataset.e,on=t>=a&&t<e;s.style.visibility=on?'visible':'hidden';if(!on)return;dark=s.classList.contains('dk');const u=t-a;
+s.querySelectorAll('[data-i]').forEach(n=>{const k=ez((u-n.dataset.i)/.45);n.style.opacity=k;n.style.transform=`translateY(${(1-k)*60}px)`});
+s.querySelectorAll('[data-h]').forEach(n=>{const h=+n.dataset.h+.15,on=u>=h&&u<+n.dataset.z+.15,k=on?ez((u-h)/.35):0;if(n.className=='nt'){n.style.opacity=k;n.style.transform=`translateY(${(1-k)*40}px)`}else{n.style.borderColor=`rgba(23,112,90,${k})`;n.style.background=`rgba(127,209,185,${k*.28})`}});
+s.querySelectorAll('[data-w]').forEach(n=>{n.style.width=ez((u-n.dataset.w)/.4)*(100)+'%'})});
+tag.style.color=dark?'#fff':'#0B1F33';tag.firstChild.style.color=dark?'#7FD1B9':'#17705A';bar.style.background=dark?'#7FD1B9':'#17705A'}
+</script>
